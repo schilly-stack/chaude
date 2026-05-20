@@ -1,0 +1,44 @@
+# Pipeline data outputs — never commit
+exports/
+downloads/
+test_output/
+
+all_messages.json
+all_messages_clean.json
+windows_raw.json
+windows_deduped.json
+windows_sampled.json
+suggested_users.json
+manual_users.json
+user_map.json
+user_map_full.json
+user_map_val.json
+emote_map.json
+emote_map_compressed.txt
+local_prep_summary.json
+
+# Training data
+train.jsonl
+val.jsonl
+
+# HuggingFace tokenizer downloads
+tokenizer_base/
+tokenizer_instruct/
+tokenizer_info_base.json
+tokenizer_info_instruct.json
+
+# Tokenized datasets
+tokenized_base.arrow/
+tokenized_instruct.arrow/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Misc
+.env
+*.log
